@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/Atmis/" name="stagetest" zoom="0.5">
+	<sprite x="-1626.83534462285" sprite="BG" y="-1041.74542904879" type="none" scalex="1.26483902153168" scaley="1.27779878206464" name="BG"/>
+	<dad scalex="0.999999298440187" x="-1136.00015049532" y="-44.0000000025055"/>
+	<bf x="953" y="-99"/>
+	<gf scale="inf" x="0" y="0"/>
+	<sprite x="-493.894391544477" sprite="Light" y="-350.046208329359" type="none" scalex="2.86064624364801" scaley="2.9447409206207" name="Light"/>
+</stage>

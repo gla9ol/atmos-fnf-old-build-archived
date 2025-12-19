@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#000000",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "MARVCONCPl",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "EVERY MARVIN NEEDS HIS OWN JEFFY",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 157
+}

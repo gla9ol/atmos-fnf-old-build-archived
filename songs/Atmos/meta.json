@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "God1",
+	"color": "#1D1D1D",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Atmos",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 180
+}

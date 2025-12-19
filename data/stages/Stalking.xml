@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/Stalking/" name="Stalking" zoom="0.5">
+	<girlfriend scale="inf"/>
+	<sprite x="-1038.49762271787" sprite="Stalk" y="-437.953326923539" type="none" scalex="1.94408874792205" scaley="1.6737743491075" name="Stalk"/>
+	<sprite x="-717.844425428258" sprite="Shadow" y="846.423286764255" type="none" skewx="7.80689541938513" scale="2.16712455526723" name="Shadow"/>
+	<sprite x="1054.47239042975" sprite="Shadow" y="847.475969825661" type="none" skewx="-0.15136135474567" scalex="1.29955122743367" scaley="2.14667692989143" name="Shadow"/>
+	<dad x="-882.864648106729" y="109.195959495824"/>
+	<boyfriend scalex="0.814190918817207" x="864.820840712803" scaley="0.835237254870587" y="238.882631789256"/>
+	<sprite x="-910" sprite="W" y="-315" type="none" scalex="2.25" scaley="2.08333333333333" name="W"/>
+</stage>

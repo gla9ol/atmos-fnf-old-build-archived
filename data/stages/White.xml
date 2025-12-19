@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="Stages\White/" name="White">
+	<girlfriend/>
+	<sprite x="427.877444367599" sprite="White" y="140.838798373277" type="none" scalex="7.31969361091899" scaley="5.06947568225763" name="White"/>
+	<boyfriend x="1202.89178537684" y="133.258581194778"/>
+	<dad x="-271.032619880841" y="142.811456140092"/>
+</stage>

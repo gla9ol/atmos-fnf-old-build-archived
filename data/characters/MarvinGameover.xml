@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="200" y="570" sprite="Gameover" antialiasing="false" flipX="true" icon="MARVCONCPl" color="#7BD4F6" gameOverChar="MARVCONCPl">
+	<anim name="idle" anim="IDLE" x="10" y="25" fps="24" loop="true"/>
+	<anim name="singLEFT" anim="LEFT" x="45" y="30" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="DOWN" x="1" y="2" fps="24" loop="false"/>
+	<anim name="singUP" anim="UP" x="0" y="50" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="RIGHT" x="0" y="45" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="BF UP MISS" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="BF LEFT MISS" x="-1" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="BF RIGHT MISS" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="BF DOWN MISS" x="0" y="0" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="200" y="570" sprite="God2" antialiasing="false" camy="-80" icon="GOD2" color="#7BD4F6" gameOverChar="MARVCONCPl">
+	<anim name="idle" anim="Idle" x="35" y="65" loop="true"/>
+</character>

@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="-120" y="-100" scale="1.5" camx="340" camy="450" icon="EvilLance">
+	<anim name="idle" anim="EvilLance Idle" x="-246.17" y="-202.83" loop="true"/>
+</character>

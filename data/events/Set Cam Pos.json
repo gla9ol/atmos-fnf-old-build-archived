@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Value 1:",
+			"type": "Float(-999999, 999999, 0.001, 2)",
+			"defaultValue": 0.0
+		},
+		{
+			"name": "Value 2:",
+			"type": "Float(-999999, 999999, 0.001, 2)",
+			"defaultValue": 0.0
+		}
+	]
+}

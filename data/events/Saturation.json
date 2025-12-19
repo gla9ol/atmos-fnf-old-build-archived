@@ -1,0 +1,19 @@
+{
+	"params": [
+		{
+			"name": "Target Saturation",
+			"type": "Float(0, 3, 0.01, 2)",
+			"defaultValue": 1.0
+		},
+		{
+			"name": "Tween Duration",
+			"type": "Float(0, 10, 0.01, 2)",
+			"defaultValue": 0.0
+		},
+		{
+			"name": "Saturation",
+			"type": "String",
+			"defaultValue": "both"
+		}
+	]
+}

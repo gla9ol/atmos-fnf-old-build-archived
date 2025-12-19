@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="200" y="570" sprite="Godsp1" scale="0.75" antialiasing="false" icon="God1" color="#7BD4F6" gameOverChar="MARVCONCPl">
+	<anim name="idle" anim="Idle" x="10" y="25" fps="24" loop="true"/>
+	<anim name="singLEFT" anim="Left" x="90" y="24" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="Down" x="41" y="-23" fps="24" loop="false"/>
+	<anim name="singUP" anim="Up" x="80" y="105" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Right" x="70" y="30" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="BF UP MISS" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="BF LEFT MISS" x="-1" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="BF RIGHT MISS" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="BF DOWN MISS" x="0" y="0" fps="24" loop="false"/>
+</character>
+<script>characterShadow</script>

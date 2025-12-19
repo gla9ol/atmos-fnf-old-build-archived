@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "New Camera Position (x, y)",
+			"type": "String",
+			"defaultValue": ""
+		},
+		{
+			"name": "Timing + Tweentype (time, tweenType)",
+			"type": "String",
+			"defaultValue": ""
+		}
+	]
+}

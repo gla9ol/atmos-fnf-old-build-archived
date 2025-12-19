@@ -1,0 +1,85 @@
+[BCC] Cinematic Bars.hx________PACKSEP________//she cinema my bars til i Bitto my Event Pak
+public var topCinematic = new FunkinSprite(0, -FlxG.height).makeSolid(FlxG.width*2, FlxG.height, 0xFF000000);
+public var bottomCinematic = new FunkinSprite(0, FlxG.height).makeSolid(FlxG.width*2, FlxG.height, 0xFF000000);
+
+var cinemaBars = [];
+function postCreate() for (bar in [topCinematic,bottomCinematic]) {
+	bar.camera = camHUD;
+	bar.screenCenter(0x01);
+	insert(0,bar);
+	cinemaBars.push(bar);
+}
+
+var lerpTarget = 0;
+var lerpSpeed = 0.05;
+var lerping = false;
+function onEvent(e) if (e.event.name == "[BCC] Cinematic Bars") {
+	var params = e.event.params;
+	for (bar in cinemaBars)	{
+		FlxTween.cancelTweensOf(bar); //dont let two tweens happen at the same time
+		var overHUD = params[4];
+		members.remove(bar); //because remove by itself wasnt working
+		if (overHUD) add(bar);
+		else insert(0,bar);
+	}
+	lerping = params[2] == "lerp";
+
+	var timeroPre = Std.string(params[1]).split(":"); //string parsing for backwards compatibility
+	if (timeroPre.length < 1 || timeroPre.length > 3) {
+		trace("Invalid time setting!");  //if someone messes up
+		return;
+	}
+	var timero = switch (timeroPre.length) { //set the length of the tween
+		case 1: (Conductor.stepCrochet*0.001)*timeroPre[0];
+		case 2: (Conductor.crochet*0.001)*timeroPre[0] + (Conductor.stepCrochet*0.001)*timeroPre[1];
+		case 3: (Conductor.crochet*0.004)*timeroPre[0] + (Conductor.crochet*0.001)*timeroPre[1] + (Conductor.stepCrochet*0.001)*timeroPre[2];
+	}
+
+	switch (params[2]) {
+		case "none (happens instantly)": //instant snap to the pixel height
+			topCinematic.y = params[0]-FlxG.height;
+			bottomCinematic.y = FlxG.height-params[0];
+		case "lerp":
+			lerpTarget = params[0];
+			lerpSpeed = params[5];
+		default:
+			var barEase = CoolUtil.flxeaseFromString(params[2],params[3]);
+			for (s => bar in cinemaBars) FlxTween.tween(bar,{y:[params[0]-FlxG.height,FlxG.height-params[0]][s]},timero,{ease:barEase});
+	}
+}
+
+function update() if (lerping) for (s => bar in cinemaBars) bar.y = lerp(bar.y,[lerpTarget-FlxG.height,FlxG.height-lerpTarget][s],lerpSpeed);
+________PACKSEP________{
+	"params": [
+		{
+			"name": "Height Target (pixels, 0 to 361 (off to blocks entire screen)",
+			"type": "Float(0, 361, 0.01, 2)",
+			"defaultValue": 120
+		},
+		{
+			"name": "Tween Time (M:B:S, B:S or S)",
+			"type": "String",
+			"defaultValue": "1:0"
+		},
+		{
+			"name": "Tween Ease",
+			"type": "DropDown('none (happens instantly)','linear', 'lerp', 'back', 'bounce', 'circ', 'cube', 'elastic', 'expo', 'quad', 'quart', 'quint', 'sine', 'smoothStep', 'smootherStep')",
+			"defValue": "circ"
+		},
+		{
+			"name": "Tween Type",
+			"type": "DropDown('In', 'Out', 'InOut')",
+			"defValue": "In"
+		},
+		{
+			"name": "Go over HUD",
+			"type": "Bool",
+			"defaultValue": false
+		},
+		{
+			"name": "(for 'lerp' ease) lerp speed",
+			"type": "String",
+			"defaultValue": "0.05"
+		}
+	]
+}________PACKSEP________iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAGlJREFUOI3tU0EKwCAMi+Ij2v8/Lv6iO1lKV8aGO+ywgIgp0SbFBsCwgb4j/sYFYwUwSSdF1c+i6nzFwQAjaU/3td7JILZcIdYnCVF1Gz2SUXCFSbqmtJC7yQ+cLOxg4EYGEXms7f8LOAC3H1lkFwdKegAAAABJRU5ErkJggg==

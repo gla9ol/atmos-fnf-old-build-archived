@@ -1,0 +1,108 @@
+Control Stage.hx________PACKSEP________// trace(stage.getSprite("fireb").x);
+// trace(stage.getSprite("fireb").y);
+// trace(stage.getSprite("fireb").scrollFactor.x);
+// trace(stage.getSprite("fireb").scrollFactor.y);
+// trace(stage.getSprite("fireb").angle);
+// trace(stage.getSprite("fireb").alpha);
+// trace(stage.getSprite("fireb").scale.x);
+// trace(stage.getSprite("fireb").scale.y);
+// trace(stage.getSprite("fireb").skew.x);
+// trace(stage.getSprite("fireb").skew.y);
+
+function onEvent(event) {
+    if (event.event.name == "Control Stage") {
+
+        var sprite = stage.getSprite(event.event.params[0]);
+        var moveMode = event.event.params[1];
+        var xPos:Float = event.event.params[2];
+        var yPos:Float = event.event.params[3];
+        var xScroll:Float = event.event.params[4];
+        var yScroll:Float = event.event.params[5];
+        var xScale:Float = event.event.params[6];
+        var yScale:Float = event.event.params[7];
+        var xSkew:Float = event.event.params[8];
+        var ySkew:Float = event.event.params[9];
+        var angle:Float = event.event.params[10];
+        var alpha:Float = event.event.params[11];
+
+
+        if(moveMode != "Dont Move"){
+        var finalX = (moveMode == "Absolute") ? xPos : sprite.x + xPos;
+        var finalY = (moveMode == "Absolute") ? yPos : sprite.y + yPos;
+            sprite.x = finalX;
+            sprite.y = finalY;
+        }
+
+        sprite.scrollFactor.x = xScroll;
+        sprite.scrollFactor.y = yScroll;
+        sprite.scale.x = xScale;
+        sprite.scale.y = yScale;
+        sprite.skew.x = xSkew;
+        sprite.skew.y = ySkew;
+        sprite.angle = angle;
+        sprite.alpha = alpha;
+}}________PACKSEP________{
+  "params": [
+    {
+      "name": "Stage Sprite Name",
+      "type": "String",
+      "defaultValue": "StageSpriteName"
+    },
+    {
+      "name": "Move Mode",
+      "type": "DropDown('Dont Move','Absolute','Relative')",
+      "defaultValue": "Dont Move"
+    },
+    {
+      "name": "X Position",
+      "type": "Float(-100000, 100000, 1, 2)",
+      "defaultValue": "0"
+    },
+    {
+      "name": "Y Position",
+      "type": "Float(-100000, 100000, 1, 2)",
+      "defaultValue": "0"
+    },
+    {
+      "name": "Scroll X",
+      "type": "Float(-10, 10, 0.01, 2)",
+      "defaultValue": "1"
+    },
+    {
+      "name": "Scroll Y",
+      "type": "Float(-10, 10, 0.01, 2)",
+      "defaultValue": "1"
+    },
+    {
+      "name": "Scale X",
+      "type": "Float(0, 10, 0.01, 2)",
+      "defaultValue": "1"
+    },
+    {
+      "name": "Scale Y",
+      "type": "Float(0, 10, 0.01, 2)",
+      "defaultValue": "1"
+    },
+    {
+  "name": "Skew X (Doesn't work)",
+  "type": "Float(-5, 5, 0.01, 2)",
+  "defaultValue": "0"
+},
+{
+  "name": "Skew Y (Doesn't work)",
+  "type": "Float(-5, 5, 0.01, 2)",
+  "defaultValue": "0"
+},
+    {
+      "name": "Angle",
+      "type": "Float(-360, 360, 1, 2)",
+      "defaultValue": "0"
+    },
+    {
+      "name": "Alpha",
+      "type": "Float(0, 1, 0.01, 2)",
+      "defaultValue": "1"
+    }
+  ]
+}
+________PACKSEP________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

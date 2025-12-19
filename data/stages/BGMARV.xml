@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/BGMARV/" name="BGMARV" zoom="0.35">
+	<gf x="628" y="-78"/>
+	<sprite x="-756.391979965986" sprite="BGMARV" y="-960.488771924346" type="none" scalex="1.51560790992926" scaley="1.00951122807565" name="BGMARV"/>
+	<sprite x="-829.812019669259" sprite="BGMARV" y="-960.492549695586" scalex="1.00573002268321" scaley="1.00950745030441" name="BGMARV"/>
+	<dad camxoffset="60" x="-360" camyoffset="-200" y="-638"/>
+	<bf x="1370" camyoffset="-260" y="-159"/>
+	<sprite x="-711.000000000513" sprite="1" y="-495.000000003125" type="none" skewx="-0.299999999961487" scalex="1.5652418447694" scaley="1.49500000000312" name="1"/>
+</stage>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="MarvFireConcept" scale="0.7" camx="220" camy="700" icon="EMNHOJCONCEPT">
+	<anim name="idle" anim="IDLE" x="-484.43" y="-838.71"/>
+	<anim name="singDOWN" anim="DOWN" x="-499" y="-864"/>
+	<anim name="singRIGHT" anim="RIGHT" x="-492.57" y="-823.14"/>
+	<anim name="singLEFT" anim="LEFT" x="-446.29" y="-841.43"/>
+	<anim name="singUP" anim="UP" x="-488.86" y="-827.57"/>
+</character>

@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.9" name="BGMARV" folder="stages/BGMARV/" startCamPosY="600" startCamPosX="1000">
+	<gf/>
+	<dad/>
+	<bf/>
+	<combo/>
+</stage>

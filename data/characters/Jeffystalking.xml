@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character flipX="true" camy="300" isPlayer="true" icon="Jeffystalking">
+	<anim name="idle" anim="Idle" x="-173" y="-225"/>
+	<anim name="singDOWN" anim="Down" x="-42" y="-400"/>
+	<anim name="singRIGHT" anim="Right" x="-157" y="-225"/>
+	<anim name="singLEFT" anim="Left" x="-116" y="-217"/>
+	<anim name="singUP" anim="Up" x="144" y="-123"/>
+</character>

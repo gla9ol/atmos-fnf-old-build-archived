@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/Test/" name="stagetest" zoom="0.5">
+	<sprite antialiasing="false" x="-1637" sprite="Test1" y="-1036" scale="1.25" name="Test1"/>
+	<dad scalex="0.999999298440187" x="-1041.36978229064" y="1365.62576672867"/>
+	<bf x="980.623987520767" y="473.035975039074"/>
+	<gf scale="inf" x="0" y="0"/>
+</stage>

@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "Evillance",
+	"difficulties": [
+		"Hard"
+	],
+	"color": "#FFFFFF",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Stalking",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 160
+}

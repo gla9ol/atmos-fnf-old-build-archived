@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="-200" y="800" sprite="marvin" scale="2" antialiasing="false" flipX="true" isPlayer="true" icon="Marvin2" color="#A22218" gameOverChar="MarvinGameover">
+	<anim name="idle" anim="idle" x="1" loop="true"/>
+	<anim name="singLEFT" anim="left" x="3" y="1"/>
+	<anim name="singDOWN" anim="down" x="4" y="-1"/>
+	<anim name="singUP" anim="up" y="8"/>
+	<anim name="singRIGHT" anim="right" x="4"/>
+	<anim name="singUPmiss" anim="BF UP MISS"/>
+	<anim name="singLEFTmiss" anim="BF LEFT MISS" x="-1"/>
+	<anim name="singRIGHTmiss" anim="BF RIGHT MISS"/>
+	<anim name="singDOWNmiss" anim="BF DOWN MISS"/>
+</character>
