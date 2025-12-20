@@ -19,6 +19,8 @@ var time2:Float = 0.0;
 var pressed = false;
 
 function create(){
+    FlxG.mouse.visible = true;
+    
     FlxTween.tween(window, {opacity: 1}, 0.7, {ease: FlxEase.expoIn});
     CoolUtil.playMenuSong();
 
